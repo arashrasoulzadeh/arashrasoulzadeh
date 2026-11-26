@@ -17,15 +17,15 @@
 
 ### 🔥 Top 5 Active Repositories
 
-Public repos only. Ranked by `Score = (Commits × 10) + (Recency × 5) + (Stars × 2)` (recency capped at 30 days; 30 = pushed today). Push dates and stars verified on GitHub on 2026-11-17; commit totals and repository sizes are the 2026-11-15 snapshot.
+Public repos only. Ranked by `Score = (Commits × 10) + (Recency × 5) + (Stars × 2)` (recency capped at 30 days; 30 = pushed today). Repository metadata was checked on GitHub on 2026-11-26. Commit totals are the 2026-11-15 snapshot; scores use those totals with the current push dates and stars.
 
 | Rank | Repository | 📝 Commits | 🕐 Last Push | ⭐ Stars | 📦 Size | Description |
 |------|------------|:----------:|:------------:|:-------:|:-------:|-------------|
 | 🥇 | [openbirddatabase](https://github.com/arashrasoulzadeh/openbirddatabase) | 11255 | 2026-11-12 | 0 | 74.4 MB | Open Bird Database - free bird database |
-| 🥈 | [brain](https://github.com/arashrasoulzadeh/brain) | 1663 | 2026-11-16 | 0 | 1.9 MB | Go-based multi-tenant backend-as-a-service for apps, websites, and games |
-| 🥉 | [zarvan](https://github.com/arashrasoulzadeh/zarvan) | 840 | 2026-11-17 | 3 | 19.4 MB | Agent-native, simulation-first game engine built with Dart |
-| 4 | [eye](https://github.com/arashrasoulzadeh/eye) | 589 | 2026-11-14 | 2 | 8.8 MB | Multi-tenant analytics ingestion/query system with real-time dashboards |
-| 5 | [appgent](https://github.com/arashrasoulzadeh/appgent) | 86 | 2026-11-09 | 1 | 29.1 MB | Multi-agent app builder (Plan / Design / Code / QA) |
+| 🥈 | [brain](https://github.com/arashrasoulzadeh/brain) | 1663 | 2026-11-16 | 0 | 16.1 MB | Go-based multi-tenant mBaaS for apps, websites, and games |
+| 🥉 | [zarvan](https://github.com/arashrasoulzadeh/zarvan) | 840 | 2026-11-21 | 3 | 18.4 MB | Agent-native, simulation-first game engine built with Dart |
+| 4 | [eye](https://github.com/arashrasoulzadeh/eye) | 589 | 2026-11-25 | 2 | 9.0 MB | Multi-tenant analytics ingestion/query system with real-time dashboards |
+| 5 | [appgent](https://github.com/arashrasoulzadeh/appgent) | 86 | 2026-11-23 | 1 | 29.1 MB | Multi-agent app builder (Plan / Design / Code / QA) |
 
 <details>
 <summary>📂 Other public repositories</summary>
