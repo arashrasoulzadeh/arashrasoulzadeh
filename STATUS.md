@@ -1,18 +1,19 @@
 # Repository Status
 
-**Last Updated:** 2026-11-26
+**Last Updated:** 2026-11-30
 
 ## Checkout
 
 - **Branch:** `master`
-- **Upstream:** `origin/master` (the branch was up to date when this update began)
+- **Upstream:** `origin/master` (the local tracking ref matched `HEAD` when this update began)
 - **Working tree:** This update modifies `README.md` and `STATUS.md`.
-- **Latest committed change before this update:** `4a66c17` — Update public GitHub stats (2026-11-17)
+- **Latest committed change before this update:** `23dfa49` — Refresh profile repository stats (2026-11-26)
 
 ## Recent Commits
 
 | Commit | Message | Date |
 |--------|---------|------|
+| 23dfa49 | Refresh profile repository stats | 2026-11-26 |
 | 4a66c17 | Update public GitHub stats | 2026-11-17 |
 | 3998f5c | Refresh GitHub repository stats | 2026-11-15 |
 | be333fb | Refresh GitHub repository stats | 2026-11-13 |
@@ -22,8 +23,7 @@
 | 55d416e | Use compact badge style so header badges fit on one line | 2026-10-30 |
 | 4fe1d0b | Shrink activity card, remove tech stack and public stats note | 2026-10-30 |
 | 090416b | Remove top repositories heading and ranking notes | 2026-10-30 |
-| de8de8d | Remove redundant intro section, add public repos badge | 2026-10-30 |
 
 ## Public Repository Data
 
-The profile README has the current top-five table and the detailed public repository list. Repository metadata was checked against GitHub on 2026-11-26. Commit totals remain the 2026-11-15 snapshot, and the README labels that limitation alongside its ranking formula.
+The [profile README](README.md) uses GitHub push dates, stars, sizes, and the six highest-ranked default-branch commit totals checked on 2026-11-30. The remaining commit totals are from 2026-11-15.

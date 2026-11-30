@@ -17,26 +17,27 @@
 
 ### 🔥 Top 5 Active Repositories
 
-Public repos only. Ranked by `Score = (Commits × 10) + (Recency × 5) + (Stars × 2)` (recency capped at 30 days; 30 = pushed today). Repository metadata was checked on GitHub on 2026-11-26. Commit totals are the 2026-11-15 snapshot; scores use those totals with the current push dates and stars.
+Ranked by `Score = (Commits × 10) + (Recency × 5) + (Stars × 2)`, where recency starts at 30 on the push date and falls by one each day to zero. GitHub push dates, stars, sizes, and the six highest-ranked default-branch commit totals were checked on 2026-11-30. The remaining commit totals are from 2026-11-15.
 
 | Rank | Repository | 📝 Commits | 🕐 Last Push | ⭐ Stars | 📦 Size | Description |
 |------|------------|:----------:|:------------:|:-------:|:-------:|-------------|
 | 🥇 | [openbirddatabase](https://github.com/arashrasoulzadeh/openbirddatabase) | 11255 | 2026-11-12 | 0 | 74.4 MB | Open Bird Database - free bird database |
-| 🥈 | [brain](https://github.com/arashrasoulzadeh/brain) | 1663 | 2026-11-16 | 0 | 16.1 MB | Go-based multi-tenant mBaaS for apps, websites, and games |
-| 🥉 | [zarvan](https://github.com/arashrasoulzadeh/zarvan) | 840 | 2026-11-21 | 3 | 18.4 MB | Agent-native, simulation-first game engine built with Dart |
-| 4 | [eye](https://github.com/arashrasoulzadeh/eye) | 589 | 2026-11-25 | 2 | 9.0 MB | Multi-tenant analytics ingestion/query system with real-time dashboards |
-| 5 | [appgent](https://github.com/arashrasoulzadeh/appgent) | 86 | 2026-11-23 | 1 | 29.1 MB | Multi-agent app builder (Plan / Design / Code / QA) |
+| 🥈 | [brain](https://github.com/arashrasoulzadeh/brain) | 3088 | 2026-11-30 | 0 | 20.8 MB | Go-based multi-tenant mBaaS for apps, websites, and games |
+| 🥉 | [zarvan](https://github.com/arashrasoulzadeh/zarvan) | 978 | 2026-11-29 | 3 | 19.0 MB | Agent-native, simulation-first game engine built with Dart |
+| 4 | [eye](https://github.com/arashrasoulzadeh/eye) | 901 | 2026-11-25 | 2 | 9.0 MB | Multi-tenant analytics ingestion/query system with real-time dashboards |
+| 5 | [learn](https://github.com/arashrasoulzadeh/learn) | 91 | 2026-11-29 | 0 | 2.1 MB | — |
 
 <details>
 <summary>📂 Other public repositories</summary>
 
 | Repository | 📝 Commits | 🕐 Last Push | ⭐ Stars | Description |
 |------------|:----------:|:------------:|:-------:|-------------|
+| [appgent](https://github.com/arashrasoulzadeh/appgent) | 86 | 2026-11-23 | 1 | Multi-agent app builder (Plan / Design / Code / QA) |
 | [wallexbot](https://github.com/arashrasoulzadeh/wallexbot) | 69 | 2026-10-16 | 0 | Paper-trading grid bot for the Wallex exchange |
 | [wepub](https://github.com/arashrasoulzadeh/wepub) | 51 | 2026-11-03 | 0 | — |
 | [jevhub_ir](https://github.com/arashrasoulzadeh/jevhub_ir) | 29 | 2026-11-08 | 1 | — |
-| [flashbox](https://github.com/arashrasoulzadeh/flashbox) | 60 | 2021-08-31 | 0 | Just a test! |
-| [depsy](https://github.com/arashrasoulzadeh/depsy) | 56 | 2021-08-29 | 11 | Deployment made easy |
+| [flashbox](https://github.com/arashrasoulzadeh/flashbox) | 60 | 2021-09-01 | 0 | Just a test! |
+| [depsy](https://github.com/arashrasoulzadeh/depsy) | 56 | 2021-08-30 | 11 | Deployment made easy |
 | [life-sim](https://github.com/arashrasoulzadeh/life-sim) | 54 | 2026-09-12 | 0 | — |
 | [GoStreestTest](https://github.com/arashrasoulzadeh/GoStreestTest) | 35 | 2019-05-06 | 13 | API stress test written in Go |
 | [devenv](https://github.com/arashrasoulzadeh/devenv) | 31 | 2026-06-04 | 3 | Developer env switcher |
