@@ -1,29 +1,24 @@
 # Repository Status
 
-**Last Updated:** 2026-11-30
+**Last Updated:** 2026-12-21
 
 ## Checkout
 
-- **Branch:** `master`
-- **Upstream:** `origin/master` (the local tracking ref matched `HEAD` when this update began)
-- **Working tree:** This update modifies `README.md` and `STATUS.md`.
-- **Latest committed change before this update:** `23dfa49` — Refresh profile repository stats (2026-11-26)
+- **Default branch:** `master`
+- **Latest GitHub commit:** `39531b7` — Refresh profile README (2026-12-21)
+- **Previous GitHub commit:** `b305688` — Refresh profile repository stats (2026-11-30)
+- **Working tree files updated:** `README.md`, `STATUS.md`
 
-## Recent Commits
+## Recent commits
 
 | Commit | Message | Date |
-|--------|---------|------|
+| --- | --- | --- |
+| 39531b7 | Refresh profile README | 2026-12-21 |
+| b305688 | Refresh profile repository stats | 2026-11-30 |
 | 23dfa49 | Refresh profile repository stats | 2026-11-26 |
 | 4a66c17 | Update public GitHub stats | 2026-11-17 |
-| 3998f5c | Refresh GitHub repository stats | 2026-11-15 |
-| be333fb | Refresh GitHub repository stats | 2026-11-13 |
-| 3c6dd30 | Refresh GitHub repository stats | 2026-11-13 |
-| 9776147 | Refresh GitHub repository stats | 2026-11-12 |
-| 39c35c0 | Update top 5 active public repos (2026-11-09) | 2026-11-09 |
-| 55d416e | Use compact badge style so header badges fit on one line | 2026-10-30 |
-| 4fe1d0b | Shrink activity card, remove tech stack and public stats note | 2026-10-30 |
-| 090416b | Remove top repositories heading and ranking notes | 2026-10-30 |
+| 3998f5c | Refresh GitHub repository stats | 2026-11-14 |
 
-## Public Repository Data
+## Profile
 
-The [profile README](README.md) uses GitHub push dates, stars, sizes, and the six highest-ranked default-branch commit totals checked on 2026-11-30. The remaining commit totals are from 2026-11-15.
+The [profile README](README.md) introduces current areas of interest and highlights five projects. Repository activity counts were removed because they quickly become stale and distract from the project descriptions.
